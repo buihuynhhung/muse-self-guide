@@ -1,6 +1,6 @@
 <div align="center">
 
-[中文](README.md) | [English](README.en.md) | **日本語**
+[中文](README.md) | [English](README.en.md) | **日本語** | [Tiếng Việt](README.vi.md)
 
 # Muse 自用ガイド
 
