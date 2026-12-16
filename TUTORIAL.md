@@ -429,8 +429,8 @@ npx skills add erick-hj010/fish-tts-free
 备份上：身份加记忆加密备份，恢复要演练
 
 整套方法做成了技能包，包含拓扑图、每节细则和可套用模板：
-https://github.com/erick-hj010/muse-self-guide
-安装：npx skills add erick-hj010/muse-self-guide
+https://github.com/buihuynhhung/muse-self-guide
+安装：npx skills add buihuynhhung/muse-self-guide
 
 装好之后对她说一句：
 「按《Muse 自用指南》一步步带我落地：你先盘点现状，
