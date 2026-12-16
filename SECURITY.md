@@ -27,6 +27,7 @@ MIT 协议只说明授权，不等于内容安全——这点说得对。所以�
 | `SKILL.md` | 技能正文：写给 Muse 的落地流程（盘点→逐项确认→动手→验收） |
 | `TUTORIAL.md` | 写给人看的教程版，同一套方法的讲解 |
 | `README.md` / `README.en.md` / `README.ja.md` | 仓库页三语说明 |
+| `README.vi.md` | 仓库页越南语说明（fork 新增） |
 | `SECURITY.md` | 本文件：安全与信任说明 |
 | `CHANGELOG.md` | 版本升级日志 |
 | `LICENSE` | MIT 协议文本 |
