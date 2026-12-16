@@ -97,7 +97,7 @@ sha256sum -c SHA256SUMS
 ## 报告安全问题
 
 发现安全问题或与本声明不符之处，请到本仓开 GitHub Issue：
-<https://github.com/erick-hj010/muse-self-guide/issues>
+<https://github.com/buihuynhhung/muse-self-guide/issues>
 
 写清文件路径、行号与你看到的内容即可。
 

@@ -9,7 +9,7 @@
 一个技能装上，她自己盘点现状、一次问你一个决定、你确认她动手，
 一步步把班子搭起来。你只拍板和验收，不用先懂完再去配置。
 
-[![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/buihuynhhung/muse-self-guide?style=flat-square)](https://github.com/buihuynhhung/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.6.3-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#安装)
@@ -19,7 +19,7 @@
 ## 安装
 
 ```bash
-npx skills add erick-hj010/muse-self-guide
+npx skills add buihuynhhung/muse-self-guide
 ```
 
 > 本仓零可执行代码（纯 Markdown＋拓扑图）：先只读审计、主人点头再落地，可选包默认不装。详见 [SECURITY.md](SECURITY.md)。

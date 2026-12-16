@@ -10,7 +10,7 @@ Cài một skill là cô ấy tự kiểm kê hiện trạng, mỗi lần hỏi 
 bạn xác nhận thì cô ấy bắt tay làm, từng bước dựng nên ê-kíp. Bạn chỉ cần chốt và nghiệm thu,
 không phải hiểu hết mọi thứ rồi tự cấu hình.
 
-[![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/buihuynhhung/muse-self-guide?style=flat-square)](https://github.com/buihuynhhung/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.6.3-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#cài-đặt)
@@ -20,7 +20,7 @@ không phải hiểu hết mọi thứ rồi tự cấu hình.
 ## Cài đặt
 
 ```bash
-npx skills add erick-hj010/muse-self-guide
+npx skills add buihuynhhung/muse-self-guide
 ```
 
 > Kho này không có mã thực thi nào (chỉ Markdown và ảnh sơ đồ): kiểm tra chỉ-đọc trước, chủ nhân duyệt rồi mới triển khai, các skill tùy chọn mặc định không bao giờ được cài. Xem [SECURITY.md](SECURITY.md).

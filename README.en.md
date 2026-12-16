@@ -10,7 +10,7 @@ Install one skill and she inventories your current setup, asks you one decision 
 and builds the team step by step once you confirm. You only decide and accept;
 you don't have to understand everything first and then configure it yourself.
 
-[![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/buihuynhhung/muse-self-guide?style=flat-square)](https://github.com/buihuynhhung/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.6.3-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#install)
@@ -20,7 +20,7 @@ you don't have to understand everything first and then configure it yourself.
 ## Install
 
 ```bash
-npx skills add erick-hj010/muse-self-guide
+npx skills add buihuynhhung/muse-self-guide
 ```
 
 > Zero executable code in this repo (Markdown + topology images only): audit read-only first, roll out only after the owner approves, optional skills are never installed by default. See [SECURITY.md](SECURITY.md).
